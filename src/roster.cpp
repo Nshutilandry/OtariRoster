@@ -35,3 +35,19 @@ void run_round(Combatant* roster[], int count) {
         }
     }
 }
+
+bool combat_over(Combatant* roster[], int count) {
+    bool heroes_alive = false;
+    bool monsters_alive = false;
+
+    for (int i = 0; i < count; i++) {
+        if (roster[i]->is_alive()) {
+            if (roster[i]->get_side() == "Hero") {
+                heroes_alive = true;
+            } else {
+                monsters_alive = true;
+            }
+        }
+    }
+    return !heroes_alive || !monsters_alive;
+}
