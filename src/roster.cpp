@@ -60,3 +60,9 @@ std::string winning_side(Combatant* roster[], int count) {
     }
     return "No one";
 }
+
+void print_roster(Combatant* roster[], int count) {
+    for (int i = 0; i < count; i++) {
+        roster[i]->describe();
+    }
+}
