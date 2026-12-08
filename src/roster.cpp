@@ -4,3 +4,17 @@
 int roll_d20() {
     return std::rand() % 20 + 1;
 }
+
+void sort_by_initiative(Combatant* roster[], int count) {
+    for (int i = 1; i < count; i++) {
+        Combatant* key = roster[i];
+        int j = i - 1;
+
+        // Strictly less than keeps tied combatants in roster order (stable).
+        while (j >= 0 && roster[j]->get_initiative() < key->get_initiative()) {
+            roster[j + 1] = roster[j];
+            j = j - 1;
+        }
+        roster[j + 1] = key;
+    }
+}
