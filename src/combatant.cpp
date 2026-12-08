@@ -46,3 +46,20 @@ void Combatant::attack(Combatant* target) {
         std::cout << "MISS\n";
     }
 }
+
+
+std::string Combatant::get_name() const {
+    return name;
+}
+
+std::string Combatant::get_side() const {
+    return side;
+}
+
+int Combatant::get_initiative() const {
+    return initiative;
+}
+
+int Combatant::get_current_hp() const {
+    return current_hp;
+}
