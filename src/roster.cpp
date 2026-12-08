@@ -27,3 +27,11 @@ int find_by_name(Combatant* roster[], int count, const std::string& name) {
     }
     return -1;
 }
+
+void run_round(Combatant* roster[], int count) {
+    for (int i = 0; i < count; i++) {
+        if (roster[i]->is_alive()) {
+            roster[i]->take_turn(roster, count);
+        }
+    }
+}
