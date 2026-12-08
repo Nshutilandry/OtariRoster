@@ -1,4 +1,4 @@
- Otari Encounter Roster - student template
+# Otari Encounter Roster 
 #
 # BEFORE YOU BUILD: this file is a template. Replace every TEMPLATE_ placeholder.
 # Until you do, CMake stops with an error.
@@ -55,13 +55,16 @@ endif()
 # TODO: replace the TEMPLATE_SOURCE_FILE line with every .cpp file you write under src/,
 # one per line, and add a line each time you create a new one.
 # A file that is not listed is not compiled, and you will get "undefined reference" errors.
-add_library(TEMPLATE_LIB STATIC
-    src/TEMPLATE_SOURCE_FILE.cpp
+add_library(otari_lib STATIC
+    src/combatant.cpp
+    src/hero.cpp
+    src/monster.cpp
+    src/roster.cpp
 )
-target_include_directories(TEMPLATE_LIB PUBLIC include)
+target_include_directories(otari_lib PUBLIC include)
 
-add_executable(TEMPLATE_EXE app/main.cpp)
-target_link_libraries(TEMPLATE_EXE PRIVATE TEMPLATE_LIB)
+add_executable(otari_roster app/main.cpp)
+target_link_libraries(otari_roster PRIVATE otari_lib)
 
 # Catches a partly edited template (for example, only the project name was changed).
 if(TARGET TEMPLATE_LIB OR TARGET TEMPLATE_EXE)
