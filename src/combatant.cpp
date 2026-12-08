@@ -1,0 +1,10 @@
+#include "combatant.h"
+#include "roster.h"
+#include <iostream>
+
+Combatant::Combatant(const std::string& name, const std::string& side,
+                     int max_hp, int armor_class, int attack_bonus,
+                     int damage, int initiative_modifier)
+    : name(name), side(side), max_hp(max_hp), current_hp(max_hp),
+      armor_class(armor_class), attack_bonus(attack_bonus), damage(damage),
+      initiative_modifier(initiative_modifier), initiative(0) {}
