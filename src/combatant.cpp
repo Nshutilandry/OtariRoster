@@ -8,3 +8,5 @@ Combatant::Combatant(const std::string& name, const std::string& side,
     : name(name), side(side), max_hp(max_hp), current_hp(max_hp),
       armor_class(armor_class), attack_bonus(attack_bonus), damage(damage),
       initiative_modifier(initiative_modifier), initiative(0) {}
+
+Combatant::~Combatant() {}
