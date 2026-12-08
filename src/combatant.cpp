@@ -28,3 +28,21 @@ void Combatant::take_damage(int amount) {
 void Combatant::roll_initiative() {
     initiative = roll_d20() + initiative_modifier;
 }
+
+
+void Combatant::attack(Combatant* target) {
+    int roll = roll_d20();
+    int total = roll + attack_bonus;
+
+    std::cout << name << " attacks " << target->name << ": rolled " << roll
+              << " + " << attack_bonus << " = " << total << " vs AC "
+              << target->armor_class << ": ";
+
+    if (total >= target->armor_class) {
+        target->take_damage(damage);
+        std::cout << "HIT for " << damage << " damage (" << target->name
+                  << " HP: " << target->current_hp << ")\n";
+    } else {
+        std::cout << "MISS\n";
+    }
+}
