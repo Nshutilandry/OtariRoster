@@ -10,3 +10,8 @@ Combatant::Combatant(const std::string& name, const std::string& side,
       initiative_modifier(initiative_modifier), initiative(0) {}
 
 Combatant::~Combatant() {}
+
+
+bool Combatant::is_alive() const {
+    return current_hp > 0;
+}
