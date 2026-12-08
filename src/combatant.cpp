@@ -23,3 +23,8 @@ void Combatant::take_damage(int amount) {
         current_hp = 0;
     }
 }
+
+
+void Combatant::roll_initiative() {
+    initiative = roll_d20() + initiative_modifier;
+}
