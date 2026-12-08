@@ -1,33 +1,24 @@
-# Otari Encounter Roster 
+# Otari Encounter Roster
 #
-# BEFORE YOU BUILD: this file is a template. Replace every TEMPLATE_ placeholder.
-# Until you do, CMake stops with an error.
-#
-#   TEMPLATE_PROJECT       your project name          (example: otari_roster)
-#   TEMPLATE_LIB           your library target name   (example: otari_lib)
-#   TEMPLATE_EXE           your executable name       (example: otari_roster)
-#   TEMPLATE_SOURCE_FILE   one line per .cpp file you write under src/
-#                          (example: src/combatant.cpp)
-#
-# Project layout expected by this file:
+# Project layout:
 #   CMakeLists.txt
 #   app/main.cpp          program entry point
 #   include/*.h           headers (one per class, plus the roster functions)
 #   src/*.cpp             sources (one per class, plus the roster functions)
 #
-# Build and run (use the executable name you chose for TEMPLATE_EXE):
+# Build and run:
 #   cmake -S . -B build
 #   cmake --build build
-#   ./build/<your executable name>
+#   ./build/otari_roster
 #
 # Debug builds are the default, so GDB has symbols with no extra flags:
-#   gdb ./build/<your executable name>
+#   gdb ./build/otari_roster
 
 cmake_minimum_required(VERSION 3.20)
 project(otari_roster LANGUAGES CXX)
 
 # Stops here until the template has been edited.
-if(PROJECT_NAME MATCHES "otari_roster")
+if(PROJECT_NAME MATCHES "^TEMPLATE_")
     message(FATAL_ERROR "CMakeLists.txt is still a template. Replace every TEMPLATE_ placeholder (see the comments at the top of the file).")
 endif()
 
@@ -43,7 +34,7 @@ endif()
 # AddressSanitizer (also reports memory leaks, which checks your new/delete pairs):
 #   cmake -S . -B build-asan -DENABLE_ASAN=ON
 #   cmake --build build-asan
-#   ./build-asan/<your executable name>
+#   ./build-asan/otari_roster
 option(ENABLE_ASAN "Build with AddressSanitizer" OFF)
 
 add_compile_options(-Wall -Wextra)
@@ -52,9 +43,6 @@ if(ENABLE_ASAN)
     add_link_options(-fsanitize=address)
 endif()
 
-# TODO: replace the TEMPLATE_SOURCE_FILE line with every .cpp file you write under src/,
-# one per line, and add a line each time you create a new one.
-# A file that is not listed is not compiled, and you will get "undefined reference" errors.
 add_library(otari_lib STATIC
     src/combatant.cpp
     src/hero.cpp
