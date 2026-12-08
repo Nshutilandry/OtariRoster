@@ -15,3 +15,11 @@ Combatant::~Combatant() {}
 bool Combatant::is_alive() const {
     return current_hp > 0;
 }
+
+
+void Combatant::take_damage(int amount) {
+    current_hp = current_hp - amount;
+    if (current_hp < 0) {
+        current_hp = 0;
+    }
+}
