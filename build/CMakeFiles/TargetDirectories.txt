@@ -1,0 +1,4 @@
+/home/inshuti-landry/OtariRoster/build/CMakeFiles/otari_lib.dir
+/home/inshuti-landry/OtariRoster/build/CMakeFiles/otari_roster.dir
+/home/inshuti-landry/OtariRoster/build/CMakeFiles/edit_cache.dir
+/home/inshuti-landry/OtariRoster/build/CMakeFiles/rebuild_cache.dir

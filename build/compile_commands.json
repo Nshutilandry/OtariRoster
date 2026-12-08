@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/inshuti-landry/OtariRoster/build",
+  "command": "/usr/bin/c++  -I/home/inshuti-landry/OtariRoster/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/otari_lib.dir/src/combatant.cpp.o -c /home/inshuti-landry/OtariRoster/src/combatant.cpp",
+  "file": "/home/inshuti-landry/OtariRoster/src/combatant.cpp",
+  "output": "CMakeFiles/otari_lib.dir/src/combatant.cpp.o"
+},
+{
+  "directory": "/home/inshuti-landry/OtariRoster/build",
+  "command": "/usr/bin/c++  -I/home/inshuti-landry/OtariRoster/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/otari_lib.dir/src/hero.cpp.o -c /home/inshuti-landry/OtariRoster/src/hero.cpp",
+  "file": "/home/inshuti-landry/OtariRoster/src/hero.cpp",
+  "output": "CMakeFiles/otari_lib.dir/src/hero.cpp.o"
+},
+{
+  "directory": "/home/inshuti-landry/OtariRoster/build",
+  "command": "/usr/bin/c++  -I/home/inshuti-landry/OtariRoster/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/otari_lib.dir/src/monster.cpp.o -c /home/inshuti-landry/OtariRoster/src/monster.cpp",
+  "file": "/home/inshuti-landry/OtariRoster/src/monster.cpp",
+  "output": "CMakeFiles/otari_lib.dir/src/monster.cpp.o"
+},
+{
+  "directory": "/home/inshuti-landry/OtariRoster/build",
+  "command": "/usr/bin/c++  -I/home/inshuti-landry/OtariRoster/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/otari_lib.dir/src/roster.cpp.o -c /home/inshuti-landry/OtariRoster/src/roster.cpp",
+  "file": "/home/inshuti-landry/OtariRoster/src/roster.cpp",
+  "output": "CMakeFiles/otari_lib.dir/src/roster.cpp.o"
+},
+{
+  "directory": "/home/inshuti-landry/OtariRoster/build",
+  "command": "/usr/bin/c++  -I/home/inshuti-landry/OtariRoster/include -g -std=c++20 -Wall -Wextra -o CMakeFiles/otari_roster.dir/app/main.cpp.o -c /home/inshuti-landry/OtariRoster/app/main.cpp",
+  "file": "/home/inshuti-landry/OtariRoster/app/main.cpp",
+  "output": "CMakeFiles/otari_roster.dir/app/main.cpp.o"
+}
+]

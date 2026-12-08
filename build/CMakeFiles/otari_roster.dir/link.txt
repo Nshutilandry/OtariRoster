@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/otari_roster.dir/app/main.cpp.o -o otari_roster  libotari_lib.a 

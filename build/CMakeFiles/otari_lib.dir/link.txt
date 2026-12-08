@@ -1,0 +1,2 @@
+/usr/bin/ar qc libotari_lib.a CMakeFiles/otari_lib.dir/src/combatant.cpp.o CMakeFiles/otari_lib.dir/src/hero.cpp.o CMakeFiles/otari_lib.dir/src/monster.cpp.o CMakeFiles/otari_lib.dir/src/roster.cpp.o
+/usr/bin/ranlib libotari_lib.a
