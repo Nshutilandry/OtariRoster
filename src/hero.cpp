@@ -24,3 +24,10 @@ void Hero::take_turn(Combatant* roster[], int count) {
         attack(target);
     }
 }
+
+
+void Hero::describe() const {
+    std::cout << std::left << std::setw(18) << name << std::setw(9) << "Hero"
+              << "HP: " << std::setw(4) << current_hp << "AC: " << armor_class
+              << '\n';
+}
