@@ -51,3 +51,12 @@ bool combat_over(Combatant* roster[], int count) {
     }
     return !heroes_alive || !monsters_alive;
 }
+
+std::string winning_side(Combatant* roster[], int count) {
+    for (int i = 0; i < count; i++) {
+        if (roster[i]->is_alive()) {
+            return roster[i]->get_side();
+        }
+    }
+    return "No one";
+}
